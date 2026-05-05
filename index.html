@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<title>WillumsenDashboard updates</title>
+<style>body{font-family:system-ui;max-width:680px;margin:2em auto;padding:0 1em;color:#222}
+code{background:#eee;padding:.1em .3em;border-radius:3px}</style>
+<h1>WillumsenDashboard release endpoint</h1>
+<p>This page hosts auto-update metadata for the WillumsenDashboard Mac app.
+Each release publishes:</p>
+<ul>
+<li><a href="manifest.json">manifest.json</a> — version + download URL + sha256</li>
+<li><a href="manifest.json.sig">manifest.json.sig</a> — Ed25519 signature of the manifest</li>
+<li><code>Dashboard-X.Y.Z.zip</code> — the app itself</li>
+</ul>
+<p>The dashboard polls <code>manifest.json</code> hourly, verifies its signature
+against the public key bundled in every shipped app, then offers the user an
+update if the manifest version is newer than what's installed.</p>
+<p>If you found this page randomly, you probably want
+<a href="https://willumsen-cph.com/">willumsen-cph.com</a> instead.</p>
